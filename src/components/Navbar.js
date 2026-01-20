@@ -1,33 +1,32 @@
-function Navbar({ cartCount, onCartClick }) {
+import { Link } from "react-router-dom";
+
+function Navbar({ cartCount }) {
   return (
-    <header class="navbar">
-      <nav class="nav-links" onClick={() => onCartClick()}>
-        <div class="logo">
-          <span class="logo-icon">S</span>
-          <span class="logo-text">Shopzy</span>
-        </div>
-        <div class="dropdown" style={{ position: "relative" }}>
-          <img
-            src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_cart-eed150.svg"
-            alt="Cart"
-            style={{ width: "24px", height: "24px" }}
-          />
-          <span
-            style={{
-              position: "absolute",
-              top: "-6px",
-              right: "-6px",
-              background: "red",
-              color: "white",
-              borderRadius: "50%",
-              padding: "2px 6px",
-              fontSize: "12px",
-              fontWeight: "bold",
-              lineHeight: "1",
-            }}
-          >
-            {cartCount}
-          </span>
+    <header className="navbar">
+      <nav className="nav-links">
+         <Link to="/" className="logo">
+            <div className="logo">
+              <span className="logo-icon">S</span>
+              <span className="logo-text">Shopzy</span>
+            </div>
+         </Link>
+        <div className="dropdown">
+          
+          <Link to="/"> <img
+              src="https://cdn-icons-png.flaticon.com/128/10101/10101514.png"
+              alt="Cart"
+              style={{ width: "24px", height: "24px" }}
+            /></Link>
+          <Link to="/cart">
+            <img
+              src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_cart-eed150.svg"
+              alt="Cart"
+              style={{ width: "24px", height: "24px",marginLeft:"15px"}}
+            />
+            <span>{cartCount}</span>
+          </Link>
+
+           
         </div>
       </nav>
     </header>
