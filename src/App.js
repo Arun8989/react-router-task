@@ -8,7 +8,6 @@ function App() {
   const [products, setProducts] = useState([]);
   const [cart, setCart] = useState([]);
 
-  const [loading, setLoading] = useState(true); const [error, setError] = useState(null); 
   const [showToast, setShowToast] = useState(false); 
   const [showToastMessage, setShowToastMessage] = useState(""); 
   const [showToastClass, setShowToastClass] = useState("");
