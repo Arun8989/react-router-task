@@ -29,7 +29,7 @@ function Cart({ cart, onRemoveFromCart, onUpdateQuantity }) {
         <h3>Discounted Total: €{discountedTotal.toFixed(2)}</h3>
         </>
         ): (
-         <h3 style={{ textAlign: "center" }}> Please add a product from the product page</h3>
+         <h3 style={{ textAlign: "center" }}> Please add a product from the product page </h3>
 
         )}
       </div>

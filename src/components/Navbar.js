@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function Navbar({ cartCount }) {
   return (
-    <header className="navbar">
+    <header className="navbar"> 
       <nav className="nav-links">
          <Link to="/" className="logo">
             <div className="logo">

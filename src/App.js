@@ -18,7 +18,7 @@ function App() {
     fetch("https://fakestoreapi.com/products")
       .then((res) => res.json())
       .then((data) => setProducts(data));
-  }, []);
+  }, []); 
 
   const onAddCart = (product) => {
     const isAlreadyInCart = cart.find((item) => item.id === product.id);

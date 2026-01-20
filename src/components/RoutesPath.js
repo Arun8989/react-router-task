@@ -4,7 +4,7 @@ import Cart from "./Cart";
 
 function RoutesPath({ products, cart, onAddCart, onRemoveFromCart, onUpdateQuantity }) {
   return (
-    <Routes>
+    <Routes> 
       <Route
         path="/"
         element={<Home products={products} onAddCart={onAddCart} />}

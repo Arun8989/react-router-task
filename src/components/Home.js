@@ -2,7 +2,7 @@ import ProductCard from "./ProductCard";
 
 function Home({ products, onAddCart }) {
   return (
-    <div>
+    <div> 
       <h1 className="product-heading">Products List</h1>
       <div className="product-list">
         {products.map((product) => (

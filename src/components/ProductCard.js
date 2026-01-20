@@ -1,4 +1,4 @@
-function ProductCard({ product, onAddCart }) {
+function ProductCard({ product, onAddCart }) { 
   return (
     <div className="product-card">
       <img src={product.image} alt={product.title} className="product-image" />
